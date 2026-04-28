@@ -1,0 +1,60 @@
+1. What is the size of the primitive data type `int` in Java?
+A. 2 bytes
+B. 4 bytes
+C. 8 bytes
+D. It depends on the system architecture
+ANSWER: B
+2. Which data structure operates on the Last-In-First-Out (LIFO) principle?
+A. Queue
+B. Stack
+C. Linked List
+D. Binary Tree
+ANSWER: B
+3. In Java, which keyword is used to prevent a class from being subclassed?
+A. static
+B. final
+C. abstract
+D. private
+ANSWER: B
+4. What's the average time complexity of accessing a normal array with index?
+A. O(1)
+B. O(log n)
+C. O(n)
+D. O(n^2)
+ANSWER: A
+5. Which is NOT a core interface in Java Collections Framework?
+A. List
+B. Set
+C. Map
+D. Tree
+ANSWER: D
+6. In a BST, which traversal visits nodes in ascending sorted order?
+A. Pre-order
+B. In-order
+C. Post-order
+D. Level-order
+ANSWER: B
+7. Which algorithm has a guaranteed worst-case time complexity of O(n log n)?
+A. Quick Sort
+B. Merge Sort
+C. Bubble Sort
+D. Insertion Sort
+ANSWER: B
+8. What happen in Java if an error is inside a `try` but there's no `catch`, only a `finally`?
+A. The program safely ignores the exception.
+B. The program immediately crashes without executing the `finally` block.
+C. The `finally` block executes, and then the exception propagates up the call stack.
+D. A compile-time error occurs.
+ANSWER: C
+9. Which algorithm is used to find shortest path between two nodes in a graph?
+A. Depth First Search (DFS)
+B. Kruskal's Algorithm
+C. Dijkstra's Algorithm
+D. Floyd-Warshall Algorithm
+ANSWER: C
+10. What's the main difference between `String` and `StringBuilder` in Java?
+A. String is immutable, while StringBuilder is mutable.
+B. String is thread-safe, while StringBuilder is not.
+C. StringBuilder allocates less initial memory than String.
+D. String only supports ASCII, while StringBuilder supports Unicode.
+ANSWER: A
